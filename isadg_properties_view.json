@@ -26,7 +26,7 @@
     "prefix": "isadg",
     "namespace": "https://gist.github.com/anarchivist/826364",
     "propertyName": "Identity/isadg:Date",
-    "type": "Text",
+    "type": "Date",
     "options": "",
     "readOnly": false
   },
@@ -75,7 +75,7 @@
     "displayName": "Context Archivalhistory",
     "prefix": "isadg",
     "namespace": "https://gist.github.com/anarchivist/826364",
-    "propertyName": "Context/isadg:Archivalhistory",
+    "propertyName": "Context/isadg:Adminbiohistory",
     "type": "Text",
     "options": "",
     "readOnly": false
@@ -191,7 +191,7 @@
     "readOnly": false
   },
   {
-    "id": "3YZgOj81NZ",
+    "id": "isadg-alliedmaterials-originals-2",
     "displayName": "Alliedmaterials Existencelocationoriginals",
     "prefix": "isadg",
     "namespace": "https://gist.github.com/anarchivist/826364",
@@ -266,7 +266,7 @@
     "prefix": "isadg",
     "namespace": "https://gist.github.com/anarchivist/826364",
     "propertyName": "Descriptioncontrol/isadg:Descriptionsdate",
-    "type": "Text",
+    "type": "Date",
     "options": "",
     "readOnly": false
   }
